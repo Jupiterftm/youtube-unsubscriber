@@ -8,10 +8,10 @@ from YouTube channels.
 - Saves time managing subscriptions.
 
 ## Requirements
-- A YouTube account
-- At least one active channel subscription
+- A YouTube account.
+- At least one active channel subscription.
 - A browser with access to the developer console.
-- Allow pasting in the developer console
+- Allow pasting in the developer console.
 
 ## How to use
 1. Open YouTube and make sure you're logged in.
@@ -20,7 +20,7 @@ from YouTube channels.
    * Firefox or most modern browsers: Ctrl + Shift + K
 
 3. Allow pasting in the console if prompted.
-4. Paste the contents of "youtube-unsubscriber.js" into the console.
+4. Paste the contents of "youtube-unsubscriber" into the console.
 5. Press Enter.
 6. Wait for the script to finish.
 
@@ -28,4 +28,4 @@ from YouTube channels.
 Tested in Firefox. Other browsers have not yet been tested. (But they should work.)
 
 ## Disclaimer
-Use this script  at your own discretion. it interacts with YouTube's website, which may change and affect the scripts functionality
+Use this script at your own discretion. It interacts with YouTube's website, which may change and affect the scripts functionality.
