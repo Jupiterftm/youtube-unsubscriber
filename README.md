@@ -20,7 +20,7 @@ from YouTube channels.
    * Firefox or most modern browsers: Ctrl + Shift + K
 
 3. Allow pasting in the console if prompted.
-4. Paste the contents of "youtube-unsubscriber" into the console.
+4. Paste the contents of "youtube-unsubscriber.js" into the console.
 5. Press Enter.
 6. Wait for the script to finish.
 
